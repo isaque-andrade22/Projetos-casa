@@ -1,41 +1,39 @@
-:root{--cor: #61358C}
+body {
+    display: flex;              
+    flex-direction: column;     
+    justify-content: center;   
+    align-items: center;        
 
-body{
-    background: linear-gradient( #8d2803,#BF681B );
-    font-family: Arial, Helvetica, sans-serif, cursive;
-    font-size: 15px;
+    background: linear-gradient(rgb(255, 187, 0), rgb(255, 98, 0));
     background-repeat: no-repeat;
-    margin: 0;
-    padding: 0;
 
+    font-size: 30px;
+    min-height: 100vh;          
+    margin: 0;                  
+    font-family: "lora", serif;
+    border-radius: 60%;
 }
-h1{
-    margin-top: 25px;
+#getWeatherBtn{
+    width: 100px;
+    height: 25px;
+}
+
+input{
+    width: 200px;
+    height: 20px;
+}
+
+
+h1 {
+    margin-bottom: 30px;
     text-align: center;
-    color:white ;
-    
-}
-h2{
-    color: white;
-    font-size: 40px;
-    margin-left: 40px;
-    margin-top: 60px;
-
-}
-p{
-    color: white;
-    font-size: 25px;
-    margin-left: 70px;
 }
 
-footer{
-    background-color: #1B1F23;
-
+#weatherDisplay {
+    text-align: center;
 }
-img{ 
-    width: 60px;
 
-}
-container-spotify{
-    width: 10px;
+title,h1{
+    margin-bottom: 30px;
+    text-align: center;
 }
